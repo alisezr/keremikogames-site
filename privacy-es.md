@@ -13,7 +13,7 @@ permalink: /privacy/es/
 
 **Desarrollador y responsable del tratamiento:** Keremiko Games (Ali Sezer)
 **Contacto:** keremikogames@gmail.com
-**Última actualización:** 13 de octubre de 2026
+**Última actualización:** 6 de diciembre de 2026
 
 Esta política explica qué datos trata el juego "Kai: Medallion Chase",
 publicado en Google Play y en el App Store, por qué los trata y con quién
@@ -31,12 +31,18 @@ se comparten.
 - Para mejorar el juego, se recopilan estadísticas de juego (por ejemplo,
   cuántas veces mueren los jugadores en cada nivel) con Unity Analytics.
   Puede desactivarlo en Ajustes.
+- Para medir si nuestras campañas publicitarias funcionan, se envía a
+  Google, mediante Google Analytics for Firebase, el dato de que el juego
+  se abrió y de que se completaron los primeros niveles. El botón
+  **COMPARTIR DATOS** de Ajustes también lo desactiva.
+- En las tablas de clasificación aparece la bandera de su país junto a su
+  nombre. Puede cambiarla u ocultarla en Ajustes.
 - El juego muestra anuncios. Nuestros socios publicitarios tratan datos
   del dispositivo, como el identificador de publicidad.
 - La compra "Sin anuncios" se realiza a través de Google Play o del App
   Store. Nunca vemos sus datos de pago.
 - El botón **COMPARTIR DATOS** de Ajustes desactiva las estadísticas de
-  juego; en los países en los que se muestra la pantalla de
+  juego y la medición publicitaria (Firebase); en los países en los que se muestra la pantalla de
   consentimiento (Unión Europea / Espacio Económico Europeo, Reino Unido,
   Suiza y Brasil), también desactiva los anuncios personalizados. Las
   tablas de clasificación, los informes de fallos, los ajustes remotos y
@@ -60,7 +66,11 @@ envían junto con ese identificador a los servidores de Unity Technologies:
   introducido ninguno, se utiliza un nombre generado por Unity),
 - sus tiempos de finalización de nivel y sus puntuaciones,
 - el último día en que abrió el juego y el número de días distintos en
-  que ha jugado.
+  que ha jugado,
+- el código de su país: se toma del ajuste de región de su teléfono (su
+  dirección IP no se usa para esto) y se muestra a otros jugadores como
+  una bandera junto a su nombre en la tabla de clasificación. Puede
+  cambiar su país u ocultar la bandera en Ajustes.
 
 Su nombre de jugador es visible para otros jugadores en las tablas de
 clasificación; Unity añade al final del nombre un número como "#1234". No
@@ -147,6 +157,32 @@ Unión Europea / Espacio Económico Europeo, el Reino Unido, Suiza y Brasil
 (y si el juego no puede determinar su país), las estadísticas solo se
 recopilan si usted da su consentimiento: en la pantalla de consentimiento
 del primer inicio o, más adelante, con el botón **COMPARTIR DATOS**.
+
+## Medición publicitaria (Google Analytics for Firebase)
+
+Anunciamos el juego en Google Ads. Para medir si los jugadores que llegan
+desde esos anuncios realmente abren el juego y juegan, el juego envía
+estos eventos al servicio Google Analytics for Firebase de Google: el
+primer inicio y la primera vez que se completan el Nivel 1 y el Nivel 3.
+
+Junto con esto, Firebase trata automáticamente: un identificador aleatorio
+asignado a esta instalación, el identificador de publicidad del
+dispositivo (en Android, el ID de publicidad; en iOS, el IDFA solo si eligió
+"Permitir seguimiento"), la ubicación aproximada derivada de su dirección
+IP enmascarada, información de la sesión y eventos de compras dentro de la
+aplicación. No incluye su nombre ni sus datos de contacto.
+
+Estos datos se comparten con nuestra cuenta de Google Ads y solo se usan
+para medir los resultados de nuestros propios anuncios. No los usamos para
+mostrarle anuncios personalizados y no los vendemos.
+
+**Cómo desactivarlo:** el botón **COMPARTIR DATOS** de Ajustes también
+desactiva Firebase. En la Unión Europea / Espacio Económico Europeo, el
+Reino Unido, Suiza y Brasil (y si el juego no puede determinar su país),
+Firebase solo funciona si usted da su consentimiento. Si el juego recibe
+una señal de edad que indica que es menor de 13 años (véase Niños),
+Firebase no funciona en absoluto. Política de privacidad de Google:
+https://policies.google.com/privacy · Cómo usa Google los datos: https://policies.google.com/technologies/partner-sites
 
 ## Publicidad
 
@@ -313,6 +349,7 @@ Unión Europea / Espacio Económico Europeo, el Reino Unido y Suiza:
 - Registros de las tablas de clasificación: mientras el juego esté
   publicado, o hasta que solicite su eliminación.
 - Estadísticas de juego: 13 meses.
+- Datos de medición publicitaria (Firebase): 2 meses en Google Analytics.
 - Informes de fallos: 90 días de forma predeterminada en Unity.
 - Solicitudes de ajustes remotos, datos publicitarios y de compras:
   sujetos a las políticas de conservación de Unity, Google y Apple
@@ -347,7 +384,10 @@ Unido, LGPD), puede tener derecho a:
   - elimina su cuenta de jugador anónima (su identificador de jugador)
     en Unity,
   - elimina los datos del juego en su dispositivo (progreso, oro,
-    objetos, nombre de jugador, ajustes, elección de consentimiento).
+    objetos, nombre de jugador, ajustes, elección de consentimiento),
+  - restablece el identificador de Firebase en el dispositivo; los datos
+    de medición publicitaria enviados antes se eliminan automáticamente
+    a los 2 meses.
 
   Si no hay conexión a Internet, no se elimina nada. Su compra "Sin
   anuncios" permanece vinculada a su cuenta de Google Play o del App
@@ -387,7 +427,13 @@ Unido, LGPD), puede tener derecho a:
 ## Niños
 
 El juego no está dirigido a niños menores de 13 años y no recopila a
-sabiendas datos personales de niños. El juego no le pregunta su edad.
+sabiendas datos personales de niños. El juego no le pregunta su edad. En
+los dispositivos compatibles, Google Play o el App Store pueden dar al
+juego una señal de edad que solo indica si usted es menor de 13 años.
+Esta señal permanece en su dispositivo, no se envía a ningún lugar y no se
+almacena. Si se indica que es menor de 13 años, se desactivan las
+estadísticas de juego (Unity Analytics) y la medición publicitaria
+(Firebase), y los anuncios se muestran en un modo adecuado para niños.
 
 En la Unión Europea / Espacio Económico Europeo, la edad a partir de la
 cual una persona puede dar por sí misma su consentimiento a los servicios

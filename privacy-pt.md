@@ -13,7 +13,7 @@ permalink: /privacy/pt/
 
 **Desenvolvedor e controlador dos dados:** Keremiko Games (Ali Sezer)
 **Contato:** keremikogames@gmail.com
-**Última atualização:** 13 de outubro de 2026
+**Última atualização:** 6 de dezembro de 2026
 
 Esta política explica quais dados o jogo "Kai: Medallion Chase",
 publicado no Google Play e na App Store, trata, por que os trata e com
@@ -30,11 +30,18 @@ quem eles são compartilhados.
 - Para melhorar o jogo, estatísticas de jogo (por exemplo, quantas vezes
   os jogadores morrem em cada fase) são coletadas com o Unity Analytics.
   Você pode desativar isso em Ajustes.
+- Para medir se nossas campanhas de anúncios funcionam, a informação de
+  que o jogo foi aberto e de que as primeiras fases foram concluídas é
+  enviada ao Google pelo Google Analytics for Firebase. O botão **ENVIO DE
+  DADOS** em Ajustes também desativa isso.
+- Nos rankings, a bandeira do seu país aparece ao lado do seu nome. Você
+  pode trocá-la ou ocultá-la em Ajustes.
 - O jogo exibe anúncios. Nossos parceiros de publicidade tratam dados do
   dispositivo, como o ID de publicidade.
 - A compra "Remover Anúncios" é feita pelo Google Play ou pela App Store.
   Nunca vemos seus dados de pagamento.
-- O botão **ENVIO DE DADOS** em Ajustes desativa as estatísticas de jogo;
+- O botão **ENVIO DE DADOS** em Ajustes desativa as estatísticas de jogo
+  e a medição de anúncios (Firebase);
   nos países em que a tela de consentimento é exibida (União Europeia /
   Espaço Econômico Europeu, Reino Unido, Suíça e Brasil), ele também
   desativa os anúncios personalizados. Os rankings, os relatórios de
@@ -59,7 +66,11 @@ enviados com esse ID aos servidores da Unity Technologies:
   um, é usado um nome gerado pela Unity),
 - seus tempos de conclusão das fases e suas pontuações,
 - o último dia em que você abriu o jogo e o número de dias diferentes em
-  que você jogou.
+  que você jogou,
+- o código do seu país: vem da configuração de região do seu telefone
+  (seu endereço IP não é usado para isso) e aparece para outros jogadores
+  como uma bandeira ao lado do seu nome no ranking. Você pode trocar seu
+  país ou ocultar a bandeira em Ajustes.
 
 Seu nome de jogador fica visível para outros jogadores nos rankings; a
 Unity acrescenta ao final do nome um número como "#1234". Você não
@@ -143,6 +154,32 @@ Espaço Econômico Europeu, no Reino Unido, na Suíça e no Brasil (e se o
 jogo não conseguir determinar seu país), as estatísticas só são coletadas
 se você der seu consentimento: na tela de consentimento exibida na
 primeira abertura ou depois, com o botão **ENVIO DE DADOS**.
+
+## Medição de anúncios (Google Analytics for Firebase)
+
+Anunciamos o jogo no Google Ads. Para medir se os jogadores que chegam por
+esses anúncios realmente abrem e jogam o jogo, o jogo envia estes eventos
+ao serviço Google Analytics for Firebase, do Google: a primeira abertura e
+a primeira conclusão da Fase 1 e da Fase 3.
+
+Além disso, o Firebase trata automaticamente: um ID aleatório atribuído a
+esta instalação, o ID de publicidade do dispositivo (no Android, o ID de
+publicidade; no iOS, o IDFA somente se você escolheu "Permitir
+rastreamento"), a localização aproximada derivada do seu endereço IP
+mascarado, informações da sessão e eventos de compras no aplicativo. Isso
+não inclui seu nome nem seus dados de contato.
+
+Esses dados são compartilhados com a nossa conta do Google Ads e usados
+somente para medir os resultados dos nossos próprios anúncios. Não os
+usamos para mostrar anúncios personalizados a você e não os vendemos.
+
+**Como desativar:** o botão **ENVIO DE DADOS** em Ajustes também desativa
+o Firebase. Na União Europeia / Espaço Econômico Europeu, no Reino Unido,
+na Suíça e no Brasil (e se o jogo não conseguir determinar o seu país), o
+Firebase só funciona se você der consentimento. Se o jogo receber um sinal
+de idade informando que você tem menos de 13 anos (veja Crianças), o
+Firebase não funciona de forma alguma. Política de privacidade do Google:
+https://policies.google.com/privacy · Como o Google usa os dados: https://policies.google.com/technologies/partner-sites
 
 ## Publicidade
 
@@ -309,6 +346,7 @@ Europeia / Espaço Econômico Europeu, do Reino Unido e da Suíça:
 - Registros dos rankings: enquanto o jogo estiver publicado, ou até você
   pedir a exclusão.
 - Estatísticas de jogo: 13 meses.
+- Dados de medição de anúncios (Firebase): 2 meses no Google Analytics.
 - Relatórios de falhas: 90 dias por padrão na Unity.
 - Solicitações de configurações remotas, dados de publicidade e de
   compras: sujeitos às políticas de retenção da Unity, do Google e da
@@ -341,7 +379,9 @@ LGPD), você pode ter o direito de:
     Unity Analytics que as exclua dos seus servidores,
   - exclui sua conta de jogador anônima (seu ID de jogador) na Unity,
   - exclui os dados do jogo no seu dispositivo (progresso, ouro, itens,
-    nome de jogador, configurações, escolha de consentimento).
+    nome de jogador, configurações, escolha de consentimento),
+  - redefine o ID do Firebase no dispositivo; os dados de medição de
+    anúncios enviados antes são excluídos automaticamente após 2 meses.
 
   Se não houver conexão com a internet, nada é excluído. Sua compra
   "Remover Anúncios" continua vinculada à sua conta do Google Play ou da
@@ -380,7 +420,13 @@ LGPD), você pode ter o direito de:
 
 O jogo não é direcionado a crianças menores de 13 anos e não coleta
 intencionalmente dados pessoais de crianças. O jogo não pergunta sua
-idade.
+idade. Em dispositivos compatíveis, o Google Play ou a App Store podem
+dar ao jogo um sinal de idade que informa apenas se você tem menos de 13
+anos. Esse sinal fica no seu dispositivo, não é enviado a lugar nenhum e
+não é armazenado. Se for informado que você tem menos de 13 anos, as
+estatísticas de jogo (Unity Analytics) e a medição de anúncios (Firebase)
+são desativadas, e os anúncios são exibidos em modo adequado para
+crianças.
 
 Na União Europeia / Espaço Econômico Europeu, a idade a partir da qual
 uma pessoa pode consentir sozinha com serviços online varia conforme o

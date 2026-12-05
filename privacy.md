@@ -9,7 +9,7 @@ permalink: /privacy/
 
 **Geliştirici ve veri sorumlusu:** Keremiko Games (Ali Sezer)
 **İletişim:** keremikogames@gmail.com
-**Son güncelleme:** 2026-10-13
+**Son güncelleme:** 2026-12-06
 
 Bu politika, Google Play ve App Store'da yayınlanan "Kai: Kayıp Madalyon"
 oyununun hangi verileri işlediğini, neden işlediğini ve kimlerle
@@ -25,11 +25,18 @@ paylaştığını açıklar.
 - Oyunu geliştirmek için oyun istatistikleri (örneğin hangi bölümde kaç
   kez ölündüğü) Unity Analytics ile toplanır. Bunu Ayarlar'dan
   kapatabilirsiniz.
+- Reklam kampanyalarımızın işe yarayıp yaramadığını ölçmek için oyunun
+  açıldığı ve ilk bölümlerin bitirildiği bilgisi Google Analytics for
+  Firebase ile Google'a gönderilir. Bunu da Ayarlar'daki **VERİ PAYLAŞIMI**
+  düğmesi kapatır.
+- Liderlik tablosunda adınızın yanında ülkenizin bayrağı görünür.
+  Ayarlar'dan değiştirebilir ya da gizleyebilirsiniz.
 - Oyun reklam gösterir. Reklam iş ortaklarımız reklam kimliği gibi cihaz
   verilerini işler.
 - "Reklamları Kaldır" satın alımı Google Play veya App Store üzerinden
   yapılır. Ödeme bilgilerinizi görmeyiz.
-- Ayarlar'daki **VERİ PAYLAŞIMI** düğmesi oyun istatistiklerini kapatır;
+- Ayarlar'daki **VERİ PAYLAŞIMI** düğmesi oyun istatistiklerini ve reklam
+  ölçümünü (Firebase) kapatır;
   izin ekranı gösterilen ülkelerde (Avrupa Birliği / Avrupa Ekonomik Alanı,
   Birleşik Krallık, İsviçre ve Brezilya) kişiselleştirilmiş reklamı da
   kapatır. Liderlik tablosu, çökme raporları, uzaktan ayar ve satın alma
@@ -51,7 +58,11 @@ Technologies'in sunucularına gönderilir:
 - oyun içinde girdiğiniz oyuncu adı (ad girmediyseniz Unity'nin
   otomatik verdiği ad kullanılır),
 - bölüm tamamlama süreleriniz ve puanlarınız,
-- oyunu en son hangi gün açtığınız ve kaç farklı gün oynadığınız.
+- oyunu en son hangi gün açtığınız ve kaç farklı gün oynadığınız,
+- ülke kodunuz: telefonunuzun bölge ayarından alınır (IP adresiniz bunun
+  için kullanılmaz) ve liderlik tablosunda adınızın yanında bayrak olarak
+  diğer oyunculara görünür. Ayarlar'dan ülkenizi değiştirebilir ya da
+  bayrağı gizleyebilirsiniz.
 
 Oyuncu adınız liderlik tablolarında diğer oyunculara görünür; Unity adın
 sonuna "#1234" gibi bir sayı ekler. Gerçek adınızı yazmak zorunda
@@ -125,6 +136,31 @@ istediğiniz zaman kapatabilirsiniz. Avrupa Birliği / Avrupa Ekonomik
 Alanı, Birleşik Krallık, İsviçre ve Brezilya'da (ve oyun bulunduğunuz
 ülkeyi belirleyemezse) istatistik yalnızca onay verirseniz toplanır: ilk
 açılıştaki izin ekranında ya da sonradan **VERİ PAYLAŞIMI** düğmesiyle.
+
+## Reklam ölçümü (Google Analytics for Firebase)
+
+Oyunu tanıtmak için Google Ads'te reklam veriyoruz. Bu reklamlardan gelen
+oyuncuların oyunu gerçekten açıp oynadığını ölçmek için oyun, Google'ın
+Google Analytics for Firebase hizmetine şu olayları gönderir: oyunun ilk
+açılışı, Bölüm 1'in ve Bölüm 3'ün ilk kez bitirilmesi.
+
+Firebase bunlarla birlikte şunları da kendiliğinden işler: bu kuruluma
+verilen rastgele bir kimlik, cihazın reklam kimliği (Android'de reklam
+kimliği; iOS'ta yalnız "İzlemeye izin ver" dediyseniz IDFA), maskelenmiş IP
+adresinden çıkarılan yaklaşık konum, oturum bilgisi ve uygulama içi satın
+alma olayları. Adınızı veya iletişim bilgilerinizi içermez.
+
+Bu veriler Google Ads hesabımızla paylaşılır ve yalnız kendi reklamlarımızın
+sonucunu ölçmek için kullanılır. Size kişiselleştirilmiş reklam göstermek
+için kullanmayız ve satmayız.
+
+**Kapatma:** Ayarlar'daki **VERİ PAYLAŞIMI** düğmesi Firebase'i de kapatır.
+Avrupa Birliği / Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve
+Brezilya'da (ve oyun bulunduğunuz ülkeyi belirleyemezse) Firebase yalnız
+izin verirseniz çalışır. Oyun 13 yaşından küçük olduğunuzu bildiren bir yaş
+bilgisi alırsa (bkz. Çocuklar) Firebase hiç çalışmaz. Google gizlilik
+politikası: https://policies.google.com/privacy · Google'ın verileri nasıl
+kullandığı: https://policies.google.com/technologies/partner-sites
 
 ## Reklamlar
 
@@ -278,6 +314,7 @@ yapılan aktarımlar için:
 - Liderlik tablosu kayıtları: oyun yayında olduğu sürece ya da silinmesini
   isteyene kadar.
 - Oyun istatistikleri: 13 ay.
+- Reklam ölçümü verileri (Firebase): Google Analytics'te 2 ay.
 - Çökme raporları: Unity'de varsayılan olarak 90 gün.
 - Uzaktan ayar istekleri, reklam ve satın alma verileri: Unity, Google ve
   Apple'ın yukarıda bağlantısı verilen kendi saklama politikalarına tabidir.
@@ -309,7 +346,9 @@ sahip olabilirsiniz:
     sunucularından silinmesini ister,
   - Unity'deki anonim oyuncu hesabınızı (oyuncu kimliğinizi) siler,
   - cihazınızdaki oyun kayıtlarını (ilerleme, altın, eşyalar, oyuncu adı,
-    ayarlar, izin tercihi) siler.
+    ayarlar, izin tercihi) siler,
+  - cihazdaki Firebase kimliğini sıfırlar; daha önce gönderilmiş reklam
+    ölçümü verileri 2 ay sonra kendiliğinden silinir.
 
   İnternet bağlantısı yoksa hiçbir şey silinmez. "Reklamları Kaldır"
   satın alımınız Google Play veya App Store hesabınızda kalır ve geri
@@ -343,7 +382,12 @@ sahip olabilirsiniz:
 ## Çocuklar
 
 Oyun 13 yaş altı çocuklara yönelik değildir ve çocuklardan bilerek
-kişisel veri toplamaz. Oyun yaşınızı sormaz.
+kişisel veri toplamaz. Oyun yaşınızı sormaz. Destekleyen cihazlarda Google
+Play ya da App Store, oyuna yalnız 13 yaşından küçük olup olmadığınızı
+bildiren bir yaş bilgisi verebilir. Bu bilgi cihazınızda kalır, hiçbir yere
+gönderilmez ve saklanmaz. 13 yaşından küçük olduğunuz bildirilirse oyun
+istatistikleri (Unity Analytics) ve reklam ölçümü (Firebase) kapanır,
+reklamlar çocuklara uygun modda gösterilir.
 
 Avrupa Birliği / Avrupa Ekonomik Alanı'nda kişinin çevrimiçi hizmetler
 için kendi başına rıza verebileceği yaş ülkeye göre 13 ile 16 arasında
@@ -386,7 +430,7 @@ Sorularınız için: keremikogames@gmail.com
 
 **Developer and data controller:** Keremiko Games (Ali Sezer)
 **Contact:** keremikogames@gmail.com
-**Last updated:** 2026-10-13
+**Last updated:** 2026-12-06
 
 This policy explains what data the game "Kai: Medallion Chase", published
 on Google Play and the App Store, processes, why, and with whom it is
@@ -402,11 +446,18 @@ shared.
 - To improve the game, gameplay statistics (for example, how many times
   players die in each level) are collected with Unity Analytics. You can
   turn this off in Settings.
+- To measure whether our ad campaigns work, the fact that the game was
+  opened and the first levels were completed is sent to Google via Google
+  Analytics for Firebase. The **DATA SHARING** button in Settings turns
+  this off too.
+- Your country's flag is shown next to your name on the leaderboards. You
+  can change or hide it in Settings.
 - The game shows ads. Our advertising partners process device data such
   as the advertising ID.
 - The "Remove Ads" purchase is made through Google Play or the App Store.
   We never see your payment details.
-- The **DATA SHARING** button in Settings turns off gameplay statistics;
+- The **DATA SHARING** button in Settings turns off gameplay statistics
+  and ad measurement (Firebase);
   in the countries where the consent screen is shown (European Union /
   European Economic Area, United Kingdom, Switzerland and Brazil) it also
   turns off personalized ads. Leaderboards, crash reports, remote settings
@@ -429,7 +480,11 @@ Unity Technologies' servers:
   name generated by Unity is used),
 - your level completion times and scores,
 - the last day you opened the game and the number of different days you
-  have played.
+  have played,
+- your country code: taken from your phone's region setting (your IP
+  address is not used for this) and shown to other players as a flag next
+  to your name on the leaderboard. You can change your country or hide the
+  flag in Settings.
 
 Your player name is visible to other players on the leaderboards; Unity
 adds a number such as "#1234" to the end of the name. You do not have to
@@ -508,6 +563,31 @@ European Economic Area, the United Kingdom, Switzerland and Brazil (and
 if the game cannot determine your country), statistics are collected only
 if you give consent: on the consent screen at first launch or later with
 the **DATA SHARING** button.
+
+## Ad measurement (Google Analytics for Firebase)
+
+We advertise the game on Google Ads. To measure whether players who come
+from these ads actually open and play the game, the game sends these events
+to Google's Google Analytics for Firebase service: the first launch, and
+completing Level 1 and Level 3 for the first time.
+
+Along with this, Firebase automatically processes: a random ID assigned to
+this installation, the device's advertising ID (the advertising ID on
+Android; on iOS the IDFA only if you chose "Allow Tracking"), approximate
+location derived from your masked IP address, session information and
+in-app purchase events. It does not include your name or contact details.
+
+This data is shared with our Google Ads account and used only to measure
+the results of our own ads. We do not use it to show you personalized ads
+and we do not sell it.
+
+**Turning it off:** the **DATA SHARING** button in Settings also turns
+Firebase off. In the European Union / European Economic Area, the United
+Kingdom, Switzerland and Brazil (and if the game cannot determine your
+country), Firebase runs only if you consent. If the game receives an age
+signal saying you are under 13 (see Children), Firebase does not run at
+all. Google privacy policy: https://policies.google.com/privacy · How
+Google uses data: https://policies.google.com/technologies/partner-sites
 
 ## Advertising
 
@@ -661,6 +741,7 @@ Area, the United Kingdom and Switzerland:
 - Leaderboard records: as long as the game is live, or until you ask for
   deletion.
 - Gameplay statistics: 13 months.
+- Ad measurement data (Firebase): 2 months in Google Analytics.
 - Crash reports: 90 days by default at Unity.
 - Remote settings requests, advertising and purchase data: subject to
   the retention policies of Unity, Google and Apple linked above.
@@ -692,7 +773,9 @@ have the right to:
     to delete them from its servers,
   - deletes your anonymous player account (your player ID) at Unity,
   - deletes the game data on your device (progress, gold, items, player
-    name, settings, consent choice).
+    name, settings, consent choice),
+  - resets the Firebase ID on the device; ad measurement data sent earlier
+    is deleted automatically after 2 months.
 
   If there is no internet connection, nothing is deleted. Your "Remove
   Ads" purchase stays with your Google Play or App Store account and can
@@ -728,6 +811,11 @@ have the right to:
 
 The game is not directed at children under 13 and does not knowingly
 collect personal data from children. The game does not ask for your age.
+On supported devices, Google Play or the App Store may give the game an age
+signal that only says whether you are under 13. This stays on your device,
+is not sent anywhere and is not stored. If you are reported to be under 13,
+gameplay statistics (Unity Analytics) and ad measurement (Firebase) are
+turned off and ads are shown in child-appropriate mode.
 
 In the European Union / European Economic Area, the age at which a person
 can consent to online services on their own varies by country between 13

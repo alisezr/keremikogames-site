@@ -28,6 +28,8 @@ SIL Open Font License, Version 1.1: <https://openfontlicense.org>
 
 **Graphy**: Copyright (c) 2018 Martín Pane. MIT License.
 
+**flag-icons** (7.6.0, country flags / ülke bayrakları): Copyright (c) 2013 Panayiotis Lipiridis. MIT License.
+
 ### MIT License
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:

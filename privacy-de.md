@@ -13,7 +13,7 @@ permalink: /privacy/de/
 
 **Entwickler und Verantwortlicher:** Keremiko Games (Ali Sezer)
 **Kontakt:** keremikogames@gmail.com
-**Zuletzt aktualisiert:** 13. Oktober 2026
+**Zuletzt aktualisiert:** 6. Dezember 2026
 
 Diese Erklärung beschreibt, welche Daten das bei Google Play und im App
 Store veröffentlichte Spiel „Kai: Medallion Chase“ verarbeitet, warum es
@@ -30,12 +30,18 @@ sie verarbeitet und an wen sie weitergegeben werden.
 - Zur Verbesserung des Spiels werden mit Unity Analytics Spielstatistiken
   erhoben (zum Beispiel, wie oft Spieler in jedem Level sterben). Sie
   können dies in den Optionen deaktivieren.
+- Um zu messen, ob unsere Werbekampagnen funktionieren, wird über Google
+  Analytics for Firebase an Google übermittelt, dass das Spiel geöffnet
+  und die ersten Level abgeschlossen wurden. Die Schaltfläche **DATEN
+  TEILEN** in den Optionen deaktiviert auch das.
+- In den Bestenlisten wird die Flagge Ihres Landes neben Ihrem Namen
+  angezeigt. Sie können sie in den Optionen ändern oder ausblenden.
 - Das Spiel zeigt Werbung. Unsere Werbepartner verarbeiten Gerätedaten
   wie die Werbe-ID.
 - Der Kauf „Werbung entfernen“ erfolgt über Google Play oder den App
   Store. Wir sehen Ihre Zahlungsdaten nie.
 - Die Schaltfläche **DATEN TEILEN** in den Optionen deaktiviert die
-  Spielstatistiken; in den Ländern, in denen der Einwilligungsbildschirm
+  Spielstatistiken und die Werbemessung (Firebase); in den Ländern, in denen der Einwilligungsbildschirm
   angezeigt wird (Europäische Union / Europäischer Wirtschaftsraum,
   Vereinigtes Königreich, Schweiz und Brasilien), deaktiviert sie auch die
   personalisierte Werbung. Bestenlisten, Absturzberichte,
@@ -60,7 +66,11 @@ an die Server von Unity Technologies gesendet:
   haben, wird ein von Unity erzeugter Name verwendet),
 - Ihre Level-Abschlusszeiten und Punktzahlen,
 - der letzte Tag, an dem Sie das Spiel geöffnet haben, und die Anzahl der
-  verschiedenen Tage, an denen Sie gespielt haben.
+  verschiedenen Tage, an denen Sie gespielt haben,
+- Ihr Ländercode: Er stammt aus der Regionseinstellung Ihres Telefons
+  (Ihre IP-Adresse wird dafür nicht verwendet) und wird anderen Spielern
+  als Flagge neben Ihrem Namen in der Bestenliste angezeigt. Sie können
+  Ihr Land in den Optionen ändern oder die Flagge ausblenden.
 
 Ihr Spielername ist für andere Spieler in den Bestenlisten sichtbar; Unity
 hängt an das Ende des Namens eine Zahl wie „#1234“ an. Sie müssen nicht
@@ -147,6 +157,35 @@ Königreich, in der Schweiz und in Brasilien (sowie wenn das Spiel Ihr
 Land nicht bestimmen kann) werden Statistiken nur erhoben, wenn Sie Ihre
 Einwilligung erteilen: auf dem Einwilligungsbildschirm beim ersten Start
 oder später mit der Schaltfläche **DATEN TEILEN**.
+
+## Werbemessung (Google Analytics for Firebase)
+
+Wir bewerben das Spiel über Google Ads. Um zu messen, ob Spieler, die über
+diese Anzeigen kommen, das Spiel tatsächlich öffnen und spielen, sendet
+das Spiel folgende Ereignisse an den Dienst Google Analytics for Firebase
+von Google: den ersten Start sowie den ersten Abschluss von Level 1 und
+Level 3.
+
+Zusätzlich verarbeitet Firebase automatisch: eine zufällige ID für diese
+Installation, die Werbe-ID des Geräts (unter Android die Werbe-ID; unter
+iOS die IDFA nur, wenn Sie „Tracking erlauben“ gewählt haben), den
+ungefähren Standort, der aus Ihrer maskierten IP-Adresse abgeleitet wird,
+Sitzungsinformationen und In-App-Kaufereignisse. Ihr Name und Ihre
+Kontaktdaten sind nicht enthalten.
+
+Diese Daten werden mit unserem Google-Ads-Konto geteilt und nur verwendet,
+um die Ergebnisse unserer eigenen Anzeigen zu messen. Wir verwenden sie
+nicht, um Ihnen personalisierte Werbung anzuzeigen, und verkaufen sie
+nicht.
+
+**Deaktivieren:** Die Schaltfläche **DATEN TEILEN** in den Optionen
+deaktiviert auch Firebase. In der Europäischen Union / im Europäischen
+Wirtschaftsraum, im Vereinigten Königreich, in der Schweiz und in
+Brasilien (und wenn das Spiel Ihr Land nicht bestimmen kann) läuft
+Firebase nur mit Ihrer Einwilligung. Erhält das Spiel ein Alterssignal,
+nach dem Sie unter 13 Jahre alt sind (siehe Kinder), läuft Firebase
+überhaupt nicht. Datenschutzerklärung von Google: https://policies.google.com/privacy · Wie Google
+Daten verwendet: https://policies.google.com/technologies/partner-sites
 
 ## Werbung
 
@@ -318,6 +357,7 @@ Vereinigten Königreich und der Schweiz gilt:
 - Bestenlisten-Einträge: solange das Spiel angeboten wird oder bis Sie
   die Löschung verlangen.
 - Spielstatistiken: 13 Monate.
+- Daten der Werbemessung (Firebase): 2 Monate in Google Analytics.
 - Absturzberichte: bei Unity standardmäßig 90 Tage.
 - Anfragen für Remote-Einstellungen, Werbe- und Kaufdaten: Es gelten die
   oben verlinkten Aufbewahrungsrichtlinien von Unity, Google und Apple.
@@ -351,7 +391,9 @@ Sie möglicherweise das Recht,
   - die Löschung Ihres anonymen Spielerkontos (Ihrer Spieler-ID) bei
     Unity,
   - die Löschung der Spieldaten auf Ihrem Gerät (Fortschritt, Gold,
-    Gegenstände, Spielername, Einstellungen, Einwilligungsauswahl).
+    Gegenstände, Spielername, Einstellungen, Einwilligungsauswahl),
+  - das Zurücksetzen der Firebase-ID auf dem Gerät; zuvor gesendete Daten
+    der Werbemessung werden nach 2 Monaten automatisch gelöscht.
 
   Ohne Internetverbindung wird nichts gelöscht. Ihr Kauf „Werbung
   entfernen“ bleibt Ihrem Google-Play- bzw. App-Store-Konto zugeordnet
@@ -392,7 +434,13 @@ Sie möglicherweise das Recht,
 
 Das Spiel richtet sich nicht an Kinder unter 13 Jahren und erhebt nicht
 wissentlich personenbezogene Daten von Kindern. Das Spiel fragt nicht
-nach Ihrem Alter.
+nach Ihrem Alter. Auf unterstützten Geräten können Google Play oder der
+App Store dem Spiel ein Alterssignal geben, das nur angibt, ob Sie unter
+13 Jahre alt sind. Dieses Signal bleibt auf Ihrem Gerät, wird nirgendwohin
+gesendet und nicht gespeichert. Wird gemeldet, dass Sie unter 13 Jahre alt
+sind, werden die Spielstatistiken (Unity Analytics) und die Werbemessung
+(Firebase) deaktiviert, und Werbung wird in einem kindgerechten Modus
+angezeigt.
 
 In der Europäischen Union / im Europäischen Wirtschaftsraum liegt das
 Alter, ab dem eine Person selbst in Online-Dienste einwilligen kann, je
